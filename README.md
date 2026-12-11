@@ -28,5 +28,13 @@ What I Learned
 - UNSIGNED: Allows only nonnegative numbers in numeric columns.
 
 ## Browser Output Example
-##Query 1
-![Project Logo](Assets/Query1_4.png)
+##IT WORKS
+![Project Logo](Assets/ITWORKS.png)
+
+## Browser Output Example
+## Finished product part 1
+![Project Logo](Assets/FINISHEDPART1.png)
+
+## Browser Output Example
+## Finished product part 2
+![Project Logo](Assets/FINISHEDPART2.png)
